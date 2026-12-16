@@ -85,6 +85,12 @@ python -m pip install -r requirements-dev.txt
 python -m pytest
 ```
 
+## Evaluation records
+
+The complete per-evaluation histories, execution logs, campaign parameters and baseline-comparison records are provided in the companion archive prepared for the manuscript submission. Its scope, evaluation counts and interpretation are documented in [`evaluation_logs/README.md`](evaluation_logs/README.md). The archive is supplied separately rather than committed as raw run data.
+
+The six primary campaigns contain 71–88 recorded evaluations each, including rejected evaluations. The separate baseline study contains ten seeds per method (BO, random search and differential evolution) for 10 THz and 11 THz at relative permittivity 9. Raw BO run lengths vary; the common-horizon comparison should not be confused with the complete histories.
+
 ## Citation and license
 
 The archived software version **v1.0.0** should be cited with its
